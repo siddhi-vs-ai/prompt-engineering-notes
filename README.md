@@ -1,4 +1,4 @@
-# prompt diary
+# prompt engineering notes
 
 i depend on ai a lot
 so i am saving the prompts that actually helped me
